@@ -3,7 +3,7 @@
 Welcome to the tutorial explaining how to create a new bot for Telegram. In this article you will find:
 
 * Create a new bot
-* Generate self-signed certificate
+* Generate self-signed certificate (optionsl)
 * Set up simple Reverse Proxy using Nginx
 * Register webHook in Telegram
 * Deploy your first bot and use it via messenger
@@ -15,7 +15,7 @@ To create your bot you should ask `@BotFather` to do it. Simply send a personal 
 
 ## Generate self-signed certificate
 
-If you have your domain with trusted certificates for it, please skip this chapter. Otherwise, you have to generate self-signed 
+If you have your domain with trusted certificates for it, please skip this chapter. If you wish to use LetsEncrypt, then you may take some ready solutions, like [that image](https://github.com/umputun/nginx-le), but LetsEncrypt doesn't allow to generate certificates for bare IP address. That means if you have a domain for your service, go ahead and use LE. Otherwise, you have to generate self-signed 
 certificate to set up a webhook to Telegram because this messenger requires mandatory https for the backend. Thus, performs the following actions:
 
 ### 1. Edit the san.cnf file
