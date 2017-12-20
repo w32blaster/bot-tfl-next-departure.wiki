@@ -12,6 +12,8 @@ Welcome to the tutorial explaining how to create a new bot for Telegram. In this
 
 To create your bot you should ask `@BotFather` to do it. Simply send a personal message `/newbot` to him and follow the instructions.
 
+![Telegram BotFather](https://raw.githubusercontent.com/w32blaster/bot-tfl-next-departure/master/img/Telegram_053.jpg)
+
 
 ## Generate self-signed certificate
 
